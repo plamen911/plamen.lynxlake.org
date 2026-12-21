@@ -24,6 +24,7 @@ const { items } = Astro.props;
 <style>
   .faq {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 2rem 3.5rem;
     margin: 0;
   }
@@ -44,5 +45,7 @@ const { items } = Astro.props;
   dd {
     margin: 0.6rem 0 0;
     max-width: 60ch;
+    /* The answers contain long URLs; let them break on narrow screens. */
+    overflow-wrap: anywhere;
   }
 </style>
