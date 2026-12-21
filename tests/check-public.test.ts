@@ -64,7 +64,7 @@ describe('findForbidden: generic patterns', () => {
     'Backend engineer building AI into production systems',
     'fire-investigation report drafting',
     'Introduced 436 tests to a three-year-old codebase',
-    'Available · remote B2B · Europe (UTC+2)',
+    'Available · part-time to full-time, remote B2B · Europe (UTC+2)',
     'plamen326@gmail.com',
     'up to 20 messages per hour',
     'Shopify rate-limit handling with jittered retries',

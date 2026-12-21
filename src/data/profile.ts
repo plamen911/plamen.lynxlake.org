@@ -9,7 +9,7 @@ import type { Profile } from './types';
 export const profile: Profile = {
   name: 'Plamen Markov',
   tagline: 'Backend engineer building AI into production systems',
-  availability: 'Available · remote B2B · Europe (UTC+2)',
+  availability: 'Available · part-time to full-time, remote B2B · Europe (UTC+2)',
   location: 'Pleven, Bulgaria · Europe (UTC+2)',
   email: 'plamen326@gmail.com',
   links: {
@@ -28,9 +28,9 @@ export const profile: Profile = {
   ],
 
   summary:
-    'Builds LLM features into production software and owns them after launch: a Claude plugin held to LLM-judge evals, a ' +
-    'reporting agent that takes every figure from a named tool call, a ChatGPT connector into a live back office, an MCP ' +
-    'server published on npm, and vision OCR. ' +
+    'Builds production MCP servers and LLM agents, and owns them after launch: an MCP server published on npm, a ' +
+    'reporting agent that takes every figure from a named tool call, and a ChatGPT connector into a live back office. ' +
+    'Also a Claude plugin held to LLM-judge evals, and vision OCR. ' +
     'Before that, two decades of remote backend work, most of it as the engineer responsible for the whole system, ' +
     'from architecture and data model to rollout and maintenance. ' +
     'PHP and Laravel are the foundation; TypeScript and LLM integration are where the work is heading.',

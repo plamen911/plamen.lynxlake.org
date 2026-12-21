@@ -5,7 +5,7 @@ import { findForbidden, loadLocalList } from '../scripts/forbidden';
 describe('public profile', () => {
   it('uses the exact tagline and availability strings', () => {
     expect(profile.tagline).toBe('Backend engineer building AI into production systems');
-    expect(profile.availability).toBe('Available · remote B2B · Europe (UTC+2)');
+    expect(profile.availability).toBe('Available · part-time to full-time, remote B2B · Europe (UTC+2)');
   });
 
   it('uses the public contact details', () => {
